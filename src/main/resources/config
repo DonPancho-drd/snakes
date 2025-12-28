@@ -1,0 +1,7 @@
+height=15
+width=20
+food_static=3
+name=test
+delay=500
+can_join=true
+player=player
